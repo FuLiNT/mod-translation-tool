@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+Source/yayin-*/
+Source/ekran-goruntuleri/
+Release/
+Share/
+
+# The translation catalog and user data never belong in this repository
+Minecraft-Ceviri-Verisi/
+store/
+store-*/
+yedekler/
+paylasim-deneme/
+*.exe
+*.zip
+*.pdb
+
+# Editor / OS
+.vs/
+*.user
+Thumbs.db
